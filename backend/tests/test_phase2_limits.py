@@ -22,7 +22,7 @@ def test_expired_confirmation_and_pending_limit():
         confirmations.propose("test", ["tasks:local"])
 
 
-def test_ollama_failure_preserves_rules(tmp_path, monkeypatch):
+def test_ollama_failure_preserves_rules(tmp_path, monkeypatch, wait_for_monitor):
     def unavailable(*args):
         raise OSError("offline")
 
@@ -33,7 +33,7 @@ def test_ollama_failure_preserves_rules(tmp_path, monkeypatch):
         base_url="http://127.0.0.1:8000",
         headers={"Authorization": "Bearer test", "Origin": "http://127.0.0.1:8000"},
     ) as client:
-        time.sleep(0.2)
+        wait_for_monitor(client)
         result = client.post("/api/assistant", json={"text": "Por que a RAM está ocupada?"}).json()
         assert result["source"] == "system"
         assert "Continuando pelas regras" in result["message"]

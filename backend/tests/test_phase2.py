@@ -1,5 +1,3 @@
-import time
-
 import pytest
 from fastapi.testclient import TestClient
 
@@ -46,20 +44,20 @@ def test_gesture_disabled_and_strict(client):
     assert client.post("/api/gesture/events", json={"event": "SHOW_SYSTEM_STATUS"}).status_code == 429
 
 
-def test_youtube_reserved_and_no_unmeasured_alert_claim(client):
+def test_youtube_reserved_and_no_unmeasured_alert_claim(client, wait_for_monitor):
     assert (
         client.put(
             "/api/routines/youtube", json={"id": "youtube", "name": "X", "actions": ["tasks:local"]}
         ).status_code
         == 400
     )
-    time.sleep(0.2)
+    wait_for_monitor(client)
     result = client.post("/api/assistant", json={"text": "Quais alertas existem?"}).json()
     assert "Ainda não existe diagnóstico" in result["message"]
 
 
-def test_conversation_history_and_rules_fallback(client):
-    time.sleep(0.2)
+def test_conversation_history_and_rules_fallback(client, wait_for_monitor):
+    wait_for_monitor(client)
     response = client.post("/api/assistant", json={"text": "Como está meu computador?"}).json()
     assert response["source"] == "system"
     history = client.get("/api/conversation").json()
