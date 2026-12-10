@@ -1,0 +1,10 @@
+{
+  "scope": "Sampler-only Python process, no API/browser; 20-second observation, not a long-term benchmark",
+  "samples": 9,
+  "started": "2026-11-26T01:11:49.224597+00:00",
+  "cpu_normalized_average_percent": 0.8311111111111111,
+  "cpu_normalized_peak_percent": 1.12,
+  "rss_peak_bytes": 26132480,
+  "collection_average_ms": 261.99444444444447,
+  "collection_max_ms": 379.43
+}

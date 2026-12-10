@@ -1,0 +1,54 @@
+﻿1
+00:00:00,000 --> 00:00:03,000
+NEXUS
+Investigue o desempenho do seu computador.
+
+2
+00:00:03,000 --> 00:00:09,000
+Métricas em tempo real
+Acompanhe CPU, memória e armazenamento.
+
+3
+00:00:09,000 --> 00:00:14,000
+Observe as variações
+Veja como o consumo muda ao longo do tempo.
+
+4
+00:00:14,000 --> 00:00:20,000
+Veja quem está consumindo recursos
+Consulte os processos e organize por CPU ou memória.
+
+5
+00:00:20,000 --> 00:00:25,000
+Inicie uma análise
+O NEXUS reúne medições para gerar um relatório.
+
+6
+00:00:25,000 --> 00:00:31,000
+Entenda os alertas
+Confira consumo, espaço disponível e processos em destaque.
+
+7
+00:00:31,000 --> 00:00:37,000
+Uma atividade, um contexto
+Dê um nome à tarefa e registre as condições da execução.
+
+8
+00:00:37,000 --> 00:00:41,000
+Consulte o sistema em português
+Use os comandos disponíveis no assistente local.
+
+9
+00:00:41,000 --> 00:00:47,000
+Organize tarefas com rotinas
+Escolha uma rotina cadastrada para preparar seu ambiente.
+
+10
+00:00:47,000 --> 00:00:51,000
+Você mantém o controle
+Revise e confirme antes de executar uma ação.
+
+11
+00:00:51,000 --> 00:00:55,000
+Dados reais. Mais contexto.
+Python · FastAPI · React · TypeScript · SQLite

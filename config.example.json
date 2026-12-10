@@ -1,0 +1,21 @@
+{
+  "ollama_enabled": false,
+  "ollama_model": "",
+  "gesture_enabled": false,
+  "file_history_enabled": false,
+  "roots": {},
+  "applications": {},
+  "websites": {
+    "youtube": "https://www.youtube.com",
+    "github": "https://github.com",
+    "python_docs": "https://docs.python.org/3/",
+    "mdn": "https://developer.mozilla.org/pt-BR/"
+  },
+  "routines": {
+    "development": ["app:vscode", "site:github", "site:python_docs", "folder:projects"],
+    "study": ["site:mdn", "folder:studies", "tasks:local"],
+    "productivity": ["tasks:local"],
+    "work": ["tasks:local"]
+  },
+  "tasks": []
+}
